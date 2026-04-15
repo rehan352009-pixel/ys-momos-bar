@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+    /* Dark street-food theme */
+    --background: 0.09 0.005 270;
+    --foreground: 0.95 0.005 90;
+    --card: 0.12 0.005 270;
+    --card-foreground: 0.95 0.005 90;
+    --popover: 0.12 0.005 270;
+    --popover-foreground: 0.95 0.005 90;
+    --primary: 0.78 0.17 75;
+    --primary-foreground: 0.09 0.005 270;
+    --secondary: 0.15 0.005 270;
+    --secondary-foreground: 0.95 0.005 90;
+    --muted: 0.15 0.005 270;
+    --muted-foreground: 0.55 0.01 270;
+    --accent: 0.63 0.22 38;
+    --accent-foreground: 0.09 0.005 270;
+    --destructive: 0.58 0.22 25;
+    --destructive-foreground: 0.95 0.005 90;
+    --border: 0.22 0.01 270;
+    --input: 0.22 0.01 270;
+    --ring: 0.78 0.17 75;
+    --chart-1: 0.78 0.17 75;
+    --chart-2: 0.63 0.22 38;
+    --chart-3: 0.58 0.22 25;
+    --chart-4: 0.55 0.01 270;
+    --chart-5: 0.82 0.13 90;
+    --sidebar: 0.12 0.005 270;
+    --sidebar-foreground: 0.95 0.005 90;
+    --sidebar-primary: 0.78 0.17 75;
+    --sidebar-primary-foreground: 0.09 0.005 270;
+    --sidebar-accent: 0.15 0.005 270;
+    --sidebar-accent-foreground: 0.95 0.005 90;
+    --sidebar-border: 0.22 0.01 270;
+    --sidebar-ring: 0.78 0.17 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Montserrat", sans-serif;
+  }
+}
+
+@layer utilities {
+  .neon-amber {
+    color: #ffc400;
+    text-shadow: 0 0 7px #ffc400, 0 0 10px #ffc400, 0 0 21px #ffc400, 0 0 42px
+      #ff7a18, 0 0 82px #ff7a18, 0 0 92px #ff7a18;
+  }
+
+  .neon-red {
+    color: #ff2d2d;
+    text-shadow: 0 0 7px #ff2d2d, 0 0 10px #ff2d2d, 0 0 21px #ff2d2d, 0 0 42px
+      #ff0000, 0 0 82px #ff0000;
+  }
+
+  .neon-amber-gradient {
+    background: linear-gradient(90deg, #ffc400, #ff7a18);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 15px rgba(255, 196, 0, 0.8))
+      drop-shadow(0 0 30px rgba(255, 122, 24, 0.6));
+  }
+
+  .neon-btn-amber {
+    background: linear-gradient(135deg, #ffc400, #ff7a18);
+    color: #0b0b0d;
+    font-weight: 800;
+    box-shadow: 0 0 8px #ffc400, 0 0 16px #ff7a18, 0 0 32px
+      rgba(255, 122, 24, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .neon-btn-amber:hover {
+    box-shadow: 0 0 12px #ffc400, 0 0 24px #ff7a18, 0 0 48px
+      rgba(255, 122, 24, 0.7);
+    transform: translateY(-2px);
+  }
+
+  .neon-btn-red {
+    background: transparent;
+    color: #ff2d2d;
+    border: 1px solid #ff2d2d;
+    font-weight: 700;
+    box-shadow: 0 0 6px #ff2d2d, inset 0 0 6px rgba(255, 45, 45, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  .neon-btn-red:hover {
+    background: rgba(255, 45, 45, 0.1);
+    box-shadow: 0 0 12px #ff2d2d, 0 0 24px #ff2d2d, inset 0 0 10px
+      rgba(255, 45, 45, 0.2);
+    transform: translateY(-2px);
+  }
+
+  .neon-card {
+    background: #121316;
+    border: 1px solid rgba(255, 196, 0, 0.25);
+    box-shadow: 0 0 8px rgba(255, 196, 0, 0.1), inset 0 0 8px
+      rgba(255, 122, 24, 0.03);
+    transition: all 0.3s ease;
+  }
+
+  .neon-card:hover {
+    border-color: rgba(255, 196, 0, 0.6);
+    box-shadow: 0 0 16px rgba(255, 196, 0, 0.3), 0 0 32px
+      rgba(255, 122, 24, 0.15);
+    transform: translateY(-4px);
+  }
+
+  .gallery-img:hover img {
+    transform: scale(1.08);
+  }
+
+  .section-heading {
+    color: #ffc400;
+    text-shadow: 0 0 10px #ffc400, 0 0 20px #ff7a18, 0 0 40px
+      rgba(255, 122, 24, 0.5);
+  }
+
+  .whatsapp-btn {
+    background: #25d366;
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.5);
+    transition: all 0.3s ease;
+  }
+
+  .whatsapp-btn:hover {
+    background: #1da851;
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.7);
+    transform: translateY(-2px);
+  }
+}
